@@ -1,0 +1,570 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 820" width="1440" height="820">
+  <defs>
+    <style>
+      .sans { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+    </style>
+
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+
+    <linearGradient id="tealAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+
+    <linearGradient id="beamGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#14b8a6" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <linearGradient id="funnelGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#99f6e4"/>
+    </linearGradient>
+
+    <radialGradient id="glareSpot" cx="38%" cy="40%" r="48%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="60%" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="moireLines" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#475569" stroke-width="1.3" stroke-opacity="0.32"/>
+    </pattern>
+
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+
+    <filter id="screenShadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.20"/>
+    </filter>
+
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,1.5 L8.5,5 L0,8.5 z" fill="#0d9488"/>
+    </marker>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,1.5 L8.5,5 L0,8.5 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0,1.5 L8.5,5 L0,8.5 z" fill="#64748b"/>
+    </marker>
+
+    <path id="qr0" d="M0,0h7v1h-7zM9,0h1v1h-1zM11,0h1v1h-1zM14,0h7v1h-7zM0,1h1v1h-1zM6,1h1v1h-1zM8,1h2v1h-2zM12,1h1v1h-1zM14,1h1v1h-1zM20,1h1v1h-1zM0,2h1v1h-1zM2,2h3v1h-3zM6,2h1v1h-1zM9,2h1v1h-1zM11,2h1v1h-1zM14,2h1v1h-1zM16,2h3v1h-3zM20,2h1v1h-1zM0,3h1v1h-1zM2,3h3v1h-3zM6,3h1v1h-1zM8,3h1v1h-1zM10,3h1v1h-1zM12,3h1v1h-1zM14,3h1v1h-1zM16,3h3v1h-3zM20,3h1v1h-1zM0,4h1v1h-1zM2,4h3v1h-3zM6,4h1v1h-1zM9,4h1v1h-1zM14,4h1v1h-1zM16,4h3v1h-3zM20,4h1v1h-1zM0,5h1v1h-1zM6,5h1v1h-1zM8,5h2v1h-2zM12,5h1v1h-1zM14,5h1v1h-1zM20,5h1v1h-1zM0,6h7v1h-7zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h7v1h-7zM9,7h1v1h-1zM11,7h2v1h-2zM0,8h5v1h-5zM6,8h4v1h-4zM11,8h1v1h-1zM13,8h1v1h-1zM15,8h1v1h-1zM17,8h1v1h-1zM19,8h1v1h-1zM0,9h1v1h-1zM7,9h2v1h-2zM14,9h1v1h-1zM16,9h1v1h-1zM18,9h3v1h-3zM0,10h1v1h-1zM2,10h7v1h-7zM10,10h3v1h-3zM14,10h2v1h-2zM19,10h1v1h-1zM0,11h1v1h-1zM2,11h2v1h-2zM5,11h1v1h-1zM8,11h2v1h-2zM11,11h3v1h-3zM17,11h3v1h-3zM0,12h10v1h-10zM13,12h2v1h-2zM17,12h1v1h-1zM8,13h2v1h-2zM11,13h1v1h-1zM14,13h7v1h-7zM0,14h7v1h-7zM8,14h2v1h-2zM11,14h2v1h-2zM14,14h1v1h-1zM18,14h2v1h-2zM0,15h1v1h-1zM6,15h1v1h-1zM10,15h2v1h-2zM13,15h1v1h-1zM15,15h1v1h-1zM17,15h3v1h-3zM0,16h1v1h-1zM2,16h3v1h-3zM6,16h1v1h-1zM8,16h1v1h-1zM10,16h1v1h-1zM12,16h1v1h-1zM14,16h1v1h-1zM16,16h1v1h-1zM0,17h1v1h-1zM2,17h3v1h-3zM6,17h1v1h-1zM8,17h2v1h-2zM11,17h1v1h-1zM14,17h3v1h-3zM18,17h2v1h-2zM0,18h1v1h-1zM2,18h3v1h-3zM6,18h1v1h-1zM8,18h1v1h-1zM11,18h2v1h-2zM17,18h2v1h-2zM0,19h1v1h-1zM6,19h1v1h-1zM8,19h1v1h-1zM10,19h1v1h-1zM15,19h4v1h-4zM0,20h7v1h-7zM8,20h2v1h-2zM13,20h3v1h-3zM19,20h1v1h-1z" shape-rendering="crispEdges"/>
+    <path id="qr1" d="M0,0h7v1h-7zM8,0h2v1h-2zM11,0h1v1h-1zM14,0h7v1h-7zM0,1h1v1h-1zM6,1h1v1h-1zM11,1h1v1h-1zM14,1h1v1h-1zM20,1h1v1h-1zM0,2h1v1h-1zM2,2h3v1h-3zM6,2h1v1h-1zM8,2h1v1h-1zM10,2h3v1h-3zM14,2h1v1h-1zM16,2h3v1h-3zM20,2h1v1h-1zM0,3h1v1h-1zM2,3h3v1h-3zM6,3h1v1h-1zM8,3h1v1h-1zM10,3h1v1h-1zM12,3h1v1h-1zM14,3h1v1h-1zM16,3h3v1h-3zM20,3h1v1h-1zM0,4h1v1h-1zM2,4h3v1h-3zM6,4h1v1h-1zM8,4h1v1h-1zM11,4h2v1h-2zM14,4h1v1h-1zM16,4h3v1h-3zM20,4h1v1h-1zM0,5h1v1h-1zM6,5h1v1h-1zM9,5h2v1h-2zM14,5h1v1h-1zM20,5h1v1h-1zM0,6h7v1h-7zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h7v1h-7zM0,8h4v1h-4zM6,8h1v1h-1zM8,8h1v1h-1zM10,8h4v1h-4zM16,8h3v1h-3zM20,8h1v1h-1zM0,9h1v1h-1zM5,9h1v1h-1zM7,9h1v1h-1zM10,9h1v1h-1zM14,9h1v1h-1zM16,9h1v1h-1zM18,9h3v1h-3zM2,10h1v1h-1zM5,10h3v1h-3zM9,10h1v1h-1zM17,10h4v1h-4zM1,11h1v1h-1zM3,11h3v1h-3zM8,11h1v1h-1zM10,11h2v1h-2zM15,11h3v1h-3zM2,12h6v1h-6zM10,12h1v1h-1zM13,12h2v1h-2zM17,12h1v1h-1zM8,13h3v1h-3zM12,13h1v1h-1zM16,13h1v1h-1zM19,13h1v1h-1zM0,14h7v1h-7zM9,14h1v1h-1zM11,14h1v1h-1zM13,14h4v1h-4zM0,15h1v1h-1zM6,15h1v1h-1zM10,15h2v1h-2zM13,15h1v1h-1zM15,15h1v1h-1zM17,15h3v1h-3zM0,16h1v1h-1zM2,16h3v1h-3zM6,16h1v1h-1zM11,16h1v1h-1zM15,16h4v1h-4zM20,16h1v1h-1zM0,17h1v1h-1zM2,17h3v1h-3zM6,17h1v1h-1zM8,17h7v1h-7zM0,18h1v1h-1zM2,18h3v1h-3zM6,18h1v1h-1zM8,18h2v1h-2zM11,18h2v1h-2zM17,18h2v1h-2zM0,19h1v1h-1zM6,19h1v1h-1zM8,19h1v1h-1zM10,19h3v1h-3zM14,19h1v1h-1zM16,19h1v1h-1zM20,19h1v1h-1zM0,20h7v1h-7zM8,20h3v1h-3zM12,20h1v1h-1zM14,20h1v1h-1zM16,20h1v1h-1zM18,20h1v1h-1z" shape-rendering="crispEdges"/>
+    <path id="qr2" d="M0,0h7v1h-7zM9,0h1v1h-1zM11,0h1v1h-1zM14,0h7v1h-7zM0,1h1v1h-1zM6,1h1v1h-1zM8,1h2v1h-2zM12,1h1v1h-1zM14,1h1v1h-1zM20,1h1v1h-1zM0,2h1v1h-1zM2,2h3v1h-3zM6,2h1v1h-1zM9,2h1v1h-1zM11,2h1v1h-1zM14,2h1v1h-1zM16,2h3v1h-3zM20,2h1v1h-1zM0,3h1v1h-1zM2,3h3v1h-3zM6,3h1v1h-1zM8,3h1v1h-1zM10,3h1v1h-1zM12,3h1v1h-1zM14,3h1v1h-1zM16,3h3v1h-3zM20,3h1v1h-1zM0,4h1v1h-1zM2,4h3v1h-3zM6,4h1v1h-1zM9,4h1v1h-1zM14,4h1v1h-1zM16,4h3v1h-3zM20,4h1v1h-1zM0,5h1v1h-1zM6,5h1v1h-1zM8,5h3v1h-3zM12,5h1v1h-1zM14,5h1v1h-1zM20,5h1v1h-1zM0,6h7v1h-7zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h7v1h-7zM9,7h1v1h-1zM11,7h2v1h-2zM0,8h5v1h-5zM6,8h4v1h-4zM11,8h1v1h-1zM13,8h1v1h-1zM15,8h1v1h-1zM17,8h1v1h-1zM19,8h1v1h-1zM0,9h1v1h-1zM4,9h1v1h-1zM8,9h2v1h-2zM14,9h1v1h-1zM16,9h1v1h-1zM18,9h3v1h-3zM0,10h1v1h-1zM2,10h1v1h-1zM6,10h2v1h-2zM9,10h4v1h-4zM14,10h2v1h-2zM19,10h1v1h-1zM2,11h1v1h-1zM4,11h1v1h-1zM7,11h1v1h-1zM9,11h5v1h-5zM17,11h3v1h-3zM0,12h1v1h-1zM3,12h1v1h-1zM5,12h4v1h-4zM10,12h1v1h-1zM13,12h2v1h-2zM17,12h1v1h-1zM8,13h1v1h-1zM10,13h2v1h-2zM14,13h7v1h-7zM0,14h7v1h-7zM8,14h1v1h-1zM10,14h3v1h-3zM14,14h1v1h-1zM18,14h2v1h-2zM0,15h1v1h-1zM6,15h1v1h-1zM11,15h1v1h-1zM13,15h1v1h-1zM15,15h1v1h-1zM17,15h3v1h-3zM0,16h1v1h-1zM2,16h3v1h-3zM6,16h1v1h-1zM8,16h2v1h-2zM12,16h1v1h-1zM14,16h1v1h-1zM16,16h1v1h-1zM0,17h1v1h-1zM2,17h3v1h-3zM6,17h1v1h-1zM8,17h4v1h-4zM14,17h3v1h-3zM18,17h2v1h-2zM0,18h1v1h-1zM2,18h3v1h-3zM6,18h1v1h-1zM8,18h1v1h-1zM10,18h3v1h-3zM17,18h2v1h-2zM0,19h1v1h-1zM6,19h1v1h-1zM8,19h1v1h-1zM15,19h4v1h-4zM0,20h7v1h-7zM8,20h3v1h-3zM13,20h3v1h-3zM19,20h1v1h-1z" shape-rendering="crispEdges"/>
+    <path id="qr3" d="M0,0h7v1h-7zM9,0h1v1h-1zM11,0h1v1h-1zM14,0h7v1h-7zM0,1h1v1h-1zM6,1h1v1h-1zM8,1h2v1h-2zM12,1h1v1h-1zM14,1h1v1h-1zM20,1h1v1h-1zM0,2h1v1h-1zM2,2h3v1h-3zM6,2h1v1h-1zM9,2h1v1h-1zM11,2h1v1h-1zM14,2h1v1h-1zM16,2h3v1h-3zM20,2h1v1h-1zM0,3h1v1h-1zM2,3h3v1h-3zM6,3h1v1h-1zM8,3h1v1h-1zM10,3h1v1h-1zM12,3h1v1h-1zM14,3h1v1h-1zM16,3h3v1h-3zM20,3h1v1h-1zM0,4h1v1h-1zM2,4h3v1h-3zM6,4h1v1h-1zM9,4h1v1h-1zM14,4h1v1h-1zM16,4h3v1h-3zM20,4h1v1h-1zM0,5h1v1h-1zM6,5h1v1h-1zM8,5h1v1h-1zM10,5h1v1h-1zM12,5h1v1h-1zM14,5h1v1h-1zM20,5h1v1h-1zM0,6h7v1h-7zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h7v1h-7zM9,7h1v1h-1zM11,7h2v1h-2zM0,8h5v1h-5zM6,8h4v1h-4zM11,8h1v1h-1zM13,8h1v1h-1zM15,8h1v1h-1zM17,8h1v1h-1zM19,8h1v1h-1zM0,9h1v1h-1zM4,9h2v1h-2zM9,9h2v1h-2zM14,9h1v1h-1zM16,9h1v1h-1zM18,9h3v1h-3zM0,10h1v1h-1zM4,10h4v1h-4zM9,10h1v1h-1zM11,10h2v1h-2zM14,10h2v1h-2zM19,10h1v1h-1zM3,11h2v1h-2zM9,11h5v1h-5zM17,11h3v1h-3zM1,12h1v1h-1zM3,12h1v1h-1zM5,12h3v1h-3zM9,12h1v1h-1zM13,12h2v1h-2zM17,12h1v1h-1zM8,13h2v1h-2zM11,13h1v1h-1zM14,13h7v1h-7zM0,14h7v1h-7zM8,14h2v1h-2zM11,14h2v1h-2zM14,14h1v1h-1zM18,14h2v1h-2zM0,15h1v1h-1zM6,15h1v1h-1zM11,15h1v1h-1zM13,15h1v1h-1zM15,15h1v1h-1zM17,15h3v1h-3zM0,16h1v1h-1zM2,16h3v1h-3zM6,16h1v1h-1zM8,16h1v1h-1zM10,16h1v1h-1zM12,16h1v1h-1zM14,16h1v1h-1zM16,16h1v1h-1zM0,17h1v1h-1zM2,17h3v1h-3zM6,17h1v1h-1zM8,17h1v1h-1zM10,17h2v1h-2zM14,17h3v1h-3zM18,17h2v1h-2zM0,18h1v1h-1zM2,18h3v1h-3zM6,18h1v1h-1zM8,18h5v1h-5zM17,18h2v1h-2zM0,19h1v1h-1zM6,19h1v1h-1zM8,19h2v1h-2zM15,19h4v1h-4zM0,20h7v1h-7zM8,20h1v1h-1zM10,20h1v1h-1zM13,20h3v1h-3zM19,20h1v1h-1z" shape-rendering="crispEdges"/>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect x="0" y="0" width="1440" height="820" rx="20" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="1438" height="818" rx="19" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="0" y="0" width="1440" height="6" rx="3" fill="url(#tealAccent)"/>
+
+  <!-- ==================== HEADER ==================== -->
+  <g class="sans">
+    <!-- Brand Icon -->
+    <rect x="44" y="28" width="50" height="50" rx="12" fill="#0f172a"/>
+    <rect x="53" y="37" width="13" height="13" rx="2.5" fill="none" stroke="#5eead4" stroke-width="2.5"/>
+    <rect x="57.5" y="41.5" width="4" height="4" fill="#5eead4"/>
+    <rect x="72" y="37" width="13" height="13" rx="2.5" fill="none" stroke="#5eead4" stroke-width="2.5"/>
+    <rect x="76.5" y="41.5" width="4" height="4" fill="#5eead4"/>
+    <rect x="53" y="56" width="13" height="13" rx="2.5" fill="none" stroke="#5eead4" stroke-width="2.5"/>
+    <rect x="57.5" y="60.5" width="4" height="4" fill="#5eead4"/>
+    <rect x="72" y="56" width="5.5" height="5.5" rx="1" fill="#fbbf24"/>
+    <rect x="79.5" y="63.5" width="5.5" height="5.5" rx="1" fill="#5eead4"/>
+
+    <text x="110" y="55" font-size="33" font-weight="800" fill="#0f172a" letter-spacing="-0.6">qrtable</text>
+    <rect x="236" y="32" width="194" height="26" rx="13" fill="#ccfbf1"/>
+    <text x="333" y="49" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f766e">物理隔离 &#183; 多表光学无损传输</text>
+    <text x="110" y="79" font-size="14.5" font-weight="500" fill="#475569">极限压缩  &#8594;  离线多码光流  &#8594;  手机拍屏抗损还原</text>
+
+    <!-- 3 Key Stat Chips -->
+    <g transform="translate(946, 26)">
+      <rect x="0" y="0" width="140" height="56" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+      <text x="70" y="26" text-anchor="middle" font-size="19" font-weight="800" fill="#0d9488">20.9&#215;</text>
+      <text x="70" y="45" text-anchor="middle" font-size="11.5" font-weight="600" fill="#64748b">实测单表压缩</text>
+
+      <rect x="154" y="0" width="144" height="56" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+      <text x="226" y="26" text-anchor="middle" font-size="18.5" font-weight="800" fill="#d97706">任意 K 帧</text>
+      <text x="226" y="45" text-anchor="middle" font-size="11.5" font-weight="600" fill="#64748b">GF(256) 无损还原</text>
+
+      <rect x="312" y="0" width="138" height="56" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+      <text x="381" y="26" text-anchor="middle" font-size="18.5" font-weight="800" fill="#4f46e5">SHA-256</text>
+      <text x="381" y="45" text-anchor="middle" font-size="11.5" font-weight="600" fill="#64748b">100% 校验落盘</text>
+    </g>
+  </g>
+
+  <line x1="44" y1="102" x2="1396" y2="102" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- ==================== TOP ROW: 4 VISUAL PIPELINE STAGES ==================== -->
+
+  <!-- STAGE 1: Columnar Compression Funnel -->
+  <g class="sans">
+    <rect x="44" y="124" width="276" height="374" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" filter="url(#cardShadow)"/>
+    <rect x="64" y="140" width="32" height="22" rx="11" fill="#ccfbf1"/>
+    <text x="80" y="155" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f766e" class="mono">01</text>
+    <text x="106" y="156" font-size="17" font-weight="800" fill="#0f172a">列式固实压缩</text>
+    <text x="300" y="155" text-anchor="end" font-size="11" fill="#94a3b8" class="mono">archive</text>
+
+    <!-- Visual: Row Table -> Column Clusters -->
+    <rect x="64" y="182" width="84" height="76" rx="7" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect x="70.0" y="189.0" width="15" height="12" rx="2.5" fill="#0d9488" stroke="#0d9488" stroke-width="0.7"/>
+    <rect x="88.5" y="189.0" width="15" height="12" rx="2.5" fill="#6366f1" stroke="#6366f1" stroke-width="0.7"/>
+    <rect x="107.0" y="189.0" width="15" height="12" rx="2.5" fill="#d97706" stroke="#d97706" stroke-width="0.7"/>
+    <rect x="125.5" y="189.0" width="15" height="12" rx="2.5" fill="#0284c7" stroke="#0284c7" stroke-width="0.7"/>
+    <rect x="70.0" y="205.5" width="15" height="12" rx="2.5" fill="#ccfbf1" stroke="#0d9488" stroke-width="0.7"/>
+    <rect x="88.5" y="205.5" width="15" height="12" rx="2.5" fill="#e0e7ff" stroke="#6366f1" stroke-width="0.7"/>
+    <rect x="107.0" y="205.5" width="15" height="12" rx="2.5" fill="#fef3c7" stroke="#d97706" stroke-width="0.7"/>
+    <rect x="125.5" y="205.5" width="15" height="12" rx="2.5" fill="#e0f2fe" stroke="#0284c7" stroke-width="0.7"/>
+    <rect x="70.0" y="222.0" width="15" height="12" rx="2.5" fill="#ccfbf1" stroke="#0d9488" stroke-width="0.7"/>
+    <rect x="88.5" y="222.0" width="15" height="12" rx="2.5" fill="#e0e7ff" stroke="#6366f1" stroke-width="0.7"/>
+    <rect x="107.0" y="222.0" width="15" height="12" rx="2.5" fill="#fef3c7" stroke="#d97706" stroke-width="0.7"/>
+    <rect x="125.5" y="222.0" width="15" height="12" rx="2.5" fill="#e0f2fe" stroke="#0284c7" stroke-width="0.7"/>
+    <rect x="70.0" y="238.5" width="15" height="12" rx="2.5" fill="#ccfbf1" stroke="#0d9488" stroke-width="0.7"/>
+    <rect x="88.5" y="238.5" width="15" height="12" rx="2.5" fill="#e0e7ff" stroke="#6366f1" stroke-width="0.7"/>
+    <rect x="107.0" y="238.5" width="15" height="12" rx="2.5" fill="#fef3c7" stroke="#d97706" stroke-width="0.7"/>
+    <rect x="125.5" y="238.5" width="15" height="12" rx="2.5" fill="#e0f2fe" stroke="#0284c7" stroke-width="0.7"/>
+    <rect x="210" y="182" width="86" height="76" rx="7" fill="#f8fafc" stroke="#0d9488" stroke-width="1.2"/>
+    <rect x="219" y="191" width="13" height="58" rx="3.5" fill="#0d9488" opacity="0.88"/>
+    <rect x="237" y="197" width="13" height="52" rx="3.5" fill="#6366f1" opacity="0.88"/>
+    <rect x="255" y="203" width="13" height="46" rx="3.5" fill="#d97706" opacity="0.88"/>
+    <rect x="273" y="193" width="13" height="56" rx="3.5" fill="#0284c7" opacity="0.88"/>
+    <path d="M154,220 L200,220" stroke="#0d9488" stroke-width="2" marker-end="url(#arrowTeal)"/>
+    <text x="178" y="211" text-anchor="middle" font-size="10" font-weight="700" fill="#0f766e">按列转置</text>
+    <text x="106" y="274" text-anchor="middle" font-size="10.5" fill="#64748b">行式原表</text>
+    <text x="253" y="274" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0f766e">字典 / 差分 / RLE</text>
+
+    <!-- Format Badges -->
+    <g transform="translate(64, 288)" class="mono" font-size="10.5" font-weight="700" fill="#334155">
+      <rect x="0" y="0" width="52" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+      <text x="26" y="16" text-anchor="middle">.csv</text>
+      <rect x="59" y="0" width="52" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+      <text x="85" y="16" text-anchor="middle">.tsv</text>
+      <rect x="118" y="0" width="56" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+      <text x="146" y="16" text-anchor="middle">.xlsx</text>
+      <rect x="181" y="0" width="55" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+      <text x="208.5" y="16" text-anchor="middle">.pq</text>
+    </g>
+
+    <!-- Visual Compression Funnel -->
+    <polygon points="72,330 292,330 240,406 124,406" fill="url(#funnelGrad)" stroke="#5eead4" stroke-width="1.3"/>
+    <text x="182" y="357" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">LZMA2-Ext / Zstd-22</text>
+    <text x="182" y="376" text-anchor="middle" font-size="11" font-weight="600" fill="#0f766e">固实竞速压榨</text>
+    <text x="182" y="396" text-anchor="middle" font-size="10" fill="#0f766e" class="mono">54.8 KB &#8594; 10.0 KB</text>
+
+    <line x1="182" y1="410" x2="182" y2="426" stroke="#0d9488" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+
+    <!-- QRTB Output Cube Badge -->
+    <rect x="86" y="434" width="192" height="44" rx="10" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.4"/>
+    <text x="182" y="454" text-anchor="middle" font-size="13" font-weight="800" fill="#115e59" class="mono">QRTB 固实包</text>
+    <text x="182" y="470" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0f766e">全局 + 单表 SHA-256</text>
+  </g>
+
+  <line x1="324" y1="312" x2="350" y2="312" stroke="#0d9488" stroke-width="2.4" marker-end="url(#arrowTeal)"/>
+
+  <!-- STAGE 2: Cauchy Matrix + Drop-and-Recover Visual -->
+  <g class="sans">
+    <rect x="358" y="124" width="276" height="374" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" filter="url(#cardShadow)"/>
+    <rect x="378" y="140" width="32" height="22" rx="11" fill="#fef3c7"/>
+    <text x="394" y="155" text-anchor="middle" font-size="11.5" font-weight="800" fill="#b45309" class="mono">02</text>
+    <text x="420" y="156" font-size="17" font-weight="800" fill="#0f172a">GF(256) 纠删分包</text>
+    <text x="614" y="155" text-anchor="end" font-size="11" fill="#94a3b8" class="mono">fec</text>
+
+    <!-- Cauchy Matrix Visual -->
+    <rect x="378" y="192" width="24" height="14" rx="3" fill="#ccfbf1" stroke="#0d9488" stroke-width="1"/>
+    <text x="390" y="202.5" text-anchor="middle" font-size="8.5" font-weight="700" fill="#115e59" class="mono">D0</text>
+    <rect x="378" y="210" width="24" height="14" rx="3" fill="#ccfbf1" stroke="#0d9488" stroke-width="1"/>
+    <text x="390" y="220.5" text-anchor="middle" font-size="8.5" font-weight="700" fill="#115e59" class="mono">D1</text>
+    <rect x="378" y="228" width="24" height="14" rx="3" fill="#ccfbf1" stroke="#0d9488" stroke-width="1"/>
+    <text x="390" y="238.5" text-anchor="middle" font-size="8.5" font-weight="700" fill="#115e59" class="mono">D2</text>
+    <rect x="378" y="246" width="24" height="14" rx="3" fill="#ccfbf1" stroke="#0d9488" stroke-width="1"/>
+    <text x="390" y="256.5" text-anchor="middle" font-size="8.5" font-weight="700" fill="#115e59" class="mono">D3</text>
+    <rect x="428" y="182" width="13" height="12" rx="2" fill="#0d9488" opacity="1"/>
+    <rect x="444" y="182" width="13" height="12" rx="2" fill="#f1f5f9" opacity="1"/>
+    <rect x="460" y="182" width="13" height="12" rx="2" fill="#f1f5f9" opacity="1"/>
+    <rect x="476" y="182" width="13" height="12" rx="2" fill="#f1f5f9" opacity="1"/>
+    <rect x="428" y="197" width="13" height="12" rx="2" fill="#f1f5f9" opacity="1"/>
+    <rect x="444" y="197" width="13" height="12" rx="2" fill="#0d9488" opacity="1"/>
+    <rect x="460" y="197" width="13" height="12" rx="2" fill="#f1f5f9" opacity="1"/>
+    <rect x="476" y="197" width="13" height="12" rx="2" fill="#f1f5f9" opacity="1"/>
+    <rect x="428" y="212" width="13" height="12" rx="2" fill="#f1f5f9" opacity="1"/>
+    <rect x="444" y="212" width="13" height="12" rx="2" fill="#f1f5f9" opacity="1"/>
+    <rect x="460" y="212" width="13" height="12" rx="2" fill="#0d9488" opacity="1"/>
+    <rect x="476" y="212" width="13" height="12" rx="2" fill="#f1f5f9" opacity="1"/>
+    <rect x="428" y="227" width="13" height="12" rx="2" fill="#f1f5f9" opacity="1"/>
+    <rect x="444" y="227" width="13" height="12" rx="2" fill="#f1f5f9" opacity="1"/>
+    <rect x="460" y="227" width="13" height="12" rx="2" fill="#f1f5f9" opacity="1"/>
+    <rect x="476" y="227" width="13" height="12" rx="2" fill="#0d9488" opacity="1"/>
+    <rect x="428" y="242" width="13" height="12" rx="2" fill="#d97706" opacity="0.85"/>
+    <rect x="444" y="242" width="13" height="12" rx="2" fill="#d97706" opacity="0.35"/>
+    <rect x="460" y="242" width="13" height="12" rx="2" fill="#d97706" opacity="0.65"/>
+    <rect x="476" y="242" width="13" height="12" rx="2" fill="#d97706" opacity="0.45"/>
+    <rect x="428" y="257" width="13" height="12" rx="2" fill="#d97706" opacity="0.40"/>
+    <rect x="444" y="257" width="13" height="12" rx="2" fill="#d97706" opacity="0.90"/>
+    <rect x="460" y="257" width="13" height="12" rx="2" fill="#d97706" opacity="0.50"/>
+    <rect x="476" y="257" width="13" height="12" rx="2" fill="#d97706" opacity="0.75"/>
+    <rect x="524" y="182" width="44" height="12" rx="3" fill="#ccfbf1" stroke="#0d9488" stroke-width="0.9"/>
+    <text x="546" y="191.2" text-anchor="middle" font-size="8.5" font-weight="700" fill="#115e59" class="mono">S0</text>
+    <rect x="524" y="197" width="44" height="12" rx="3" fill="#ccfbf1" stroke="#0d9488" stroke-width="0.9"/>
+    <text x="546" y="206.2" text-anchor="middle" font-size="8.5" font-weight="700" fill="#115e59" class="mono">S1</text>
+    <rect x="524" y="212" width="44" height="12" rx="3" fill="#ccfbf1" stroke="#0d9488" stroke-width="0.9"/>
+    <text x="546" y="221.2" text-anchor="middle" font-size="8.5" font-weight="700" fill="#115e59" class="mono">S2</text>
+    <rect x="524" y="227" width="44" height="12" rx="3" fill="#ccfbf1" stroke="#0d9488" stroke-width="0.9"/>
+    <text x="546" y="236.2" text-anchor="middle" font-size="8.5" font-weight="700" fill="#115e59" class="mono">S3</text>
+    <rect x="524" y="242" width="44" height="12" rx="3" fill="#fef3c7" stroke="#d97706" stroke-width="0.9"/>
+    <text x="546" y="251.2" text-anchor="middle" font-size="8.5" font-weight="700" fill="#92400e" class="mono">P0</text>
+    <rect x="524" y="257" width="44" height="12" rx="3" fill="#fef3c7" stroke="#d97706" stroke-width="0.9"/>
+    <text x="546" y="266.2" text-anchor="middle" font-size="8.5" font-weight="700" fill="#92400e" class="mono">P1</text>
+    <text x="414" y="232" text-anchor="middle" font-size="14" font-weight="700" fill="#94a3b8">&#215;</text>
+    <text x="508" y="232" text-anchor="middle" font-size="14" font-weight="700" fill="#94a3b8">=</text>
+    <text x="459" y="286" text-anchor="middle" font-size="10" font-weight="600" fill="#64748b">柯西矩阵 (K &#8804; 96)</text>
+    <text x="596" y="218" text-anchor="middle" font-size="10" font-weight="700" fill="#0f766e">系统</text>
+    <text x="596" y="262" text-anchor="middle" font-size="10" font-weight="700" fill="#b45309">校验</text>
+
+    <!-- Drop & Recover Visual -->
+    <rect x="378" y="304" width="32" height="24" rx="5" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.3"/>
+    <text x="394" y="319.5" text-anchor="middle" font-size="10" font-weight="700" fill="#115e59" class="mono">S0</text>
+    <path d="M394,330 Q394,346 496,352" fill="none" stroke="#0d9488" stroke-width="1.3" opacity="0.75"/>
+    <rect x="418" y="304" width="32" height="24" rx="5" fill="#fef2f2" stroke="#f87171" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <text x="434" y="319.5" text-anchor="middle" font-size="10" font-weight="700" fill="#ef4444" opacity="0.45" class="mono">S1</text>
+    <path d="M427,310 L441,322 M441,310 L427,322" stroke="#dc2626" stroke-width="2" stroke-linecap="round"/>
+    <rect x="458" y="304" width="32" height="24" rx="5" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.3"/>
+    <text x="474" y="319.5" text-anchor="middle" font-size="10" font-weight="700" fill="#115e59" class="mono">S2</text>
+    <path d="M474,330 Q474,346 496,352" fill="none" stroke="#0d9488" stroke-width="1.3" opacity="0.75"/>
+    <rect x="498" y="304" width="32" height="24" rx="5" fill="#fef2f2" stroke="#f87171" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <text x="514" y="319.5" text-anchor="middle" font-size="10" font-weight="700" fill="#ef4444" opacity="0.45" class="mono">S3</text>
+    <path d="M507,310 L521,322 M521,310 L507,322" stroke="#dc2626" stroke-width="2" stroke-linecap="round"/>
+    <rect x="538" y="304" width="32" height="24" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="1.3"/>
+    <text x="554" y="319.5" text-anchor="middle" font-size="10" font-weight="700" fill="#92400e" class="mono">P0</text>
+    <path d="M554,330 Q554,346 496,352" fill="none" stroke="#d97706" stroke-width="1.3" opacity="0.75"/>
+    <rect x="578" y="304" width="32" height="24" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="1.3"/>
+    <text x="594" y="319.5" text-anchor="middle" font-size="10" font-weight="700" fill="#92400e" class="mono">P1</text>
+    <path d="M594,330 Q594,346 496,352" fill="none" stroke="#d97706" stroke-width="1.3" opacity="0.75"/>
+    <rect x="404" y="356" width="184" height="36" rx="18" fill="#ecfdf5" stroke="#10b981" stroke-width="1.4"/>
+    <text x="496" y="378" text-anchor="middle" font-size="12" font-weight="800" fill="#065f46">丢帧 / 糊屏 &#8594; 100% 还原</text>
+
+    <!-- Packet Strip -->
+    <text x="378" y="422" font-size="11" font-weight="700" fill="#475569">自描述帧包</text>
+    <text x="614" y="422" text-anchor="end" font-size="10.5" fill="#64748b">支持中途任意起停</text>
+    <rect x="378" y="434" width="68" height="32" rx="6" fill="#0f172a"/>
+    <text x="412" y="454" text-anchor="middle" font-size="11" font-weight="700" fill="#5eead4" class="mono">头 19B</text>
+    <rect x="450" y="434" width="104" height="32" rx="6" fill="#e2e8f0" stroke="#94a3b8"/>
+    <text x="502" y="454" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">数据块</text>
+    <rect x="558" y="434" width="56" height="32" rx="6" fill="#0d9488"/>
+    <text x="586" y="454" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" class="mono">CRC4B</text>
+  </g>
+
+  <line x1="638" y1="312" x2="664" y2="312" stroke="#0d9488" stroke-width="2.4" marker-end="url(#arrowTeal)"/>
+
+  <!-- STAGE 3 (HERO): Optical Air Gap -->
+  <g class="sans">
+    <rect x="672" y="124" width="388" height="374" rx="16" fill="#f8fafc" stroke="#0d9488" stroke-width="1.8" stroke-dasharray="7 5"/>
+    <rect x="760" y="111" width="212" height="24" rx="12" fill="#0f172a"/>
+    <text x="866" y="127" text-anchor="middle" font-size="11" font-weight="700" fill="#5eead4" letter-spacing="0.5">物理隔离 &#183; 零网络 &#183; 零外设</text>
+
+    <rect x="688" y="144" width="32" height="22" rx="11" fill="#ccfbf1"/>
+    <text x="704" y="159" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f766e" class="mono">03</text>
+    <text x="730" y="160" font-size="17" font-weight="800" fill="#0f172a">离线多码光流 &#8594; 拍屏</text>
+
+    <!-- Optical Beam -->
+    <polygon points="894,218 954,274 954,358 894,418" fill="url(#beamGrad)"/>
+    <path d="M914,296 Q924,316 914,336" fill="none" stroke="#14b8a6" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
+    <path d="M926,288 Q939,316 926,344" fill="none" stroke="#14b8a6" stroke-width="1.8" stroke-linecap="round" opacity="0.45"/>
+    <path d="M938,280 Q954,316 938,352" fill="none" stroke="#6366f1" stroke-width="1.8" stroke-linecap="round" opacity="0.35"/>
+
+    <!-- Dark HTML Player -->
+    <g filter="url(#screenShadow)">
+      <rect x="688" y="184" width="204" height="242" rx="12" fill="#101417" stroke="#334155" stroke-width="1.4"/>
+      <rect x="695" y="191" width="190" height="20" rx="5" fill="#182026"/>
+      <text x="703" y="204" font-size="9" font-weight="700" fill="#7ee3d4">qrtable</text>
+      <rect x="786" y="195" width="44" height="12" rx="6" fill="#14433b"/>
+      <text x="808" y="204" text-anchor="middle" font-size="7.5" font-weight="700" fill="#8ef0dc">5&#215;3 同显</text>
+      <text x="878" y="204" text-anchor="end" font-size="8" fill="#94a3b8" class="mono">6 FPS</text>
+
+      <!-- Real 5x3 QR Grid (15 codes/screen) -->
+      <rect x="697" y="246" width="34" height="34" rx="2.5" fill="#ebeef0"/><use href="#qr0" transform="translate(700,249) scale(1.3333)" fill="#0b0f12"/><circle cx="728.5" cy="248.5" r="1.6" fill="#0d9488"/>
+      <rect x="735" y="246" width="34" height="34" rx="2.5" fill="#ebeef0"/><use href="#qr1" transform="translate(738,249) scale(1.3333)" fill="#0b0f12"/><circle cx="766.5" cy="248.5" r="1.6" fill="#0d9488"/>
+      <rect x="773" y="246" width="34" height="34" rx="2.5" fill="#ebeef0"/><use href="#qr2" transform="translate(776,249) scale(1.3333)" fill="#0b0f12"/><circle cx="804.5" cy="248.5" r="1.6" fill="#0d9488"/>
+      <rect x="811" y="246" width="34" height="34" rx="2.5" fill="#ebeef0"/><use href="#qr3" transform="translate(814,249) scale(1.3333)" fill="#0b0f12"/><circle cx="842.5" cy="248.5" r="1.6" fill="#0d9488"/>
+      <rect x="849" y="246" width="34" height="34" rx="2.5" fill="#ebeef0"/><use href="#qr1" transform="translate(852,249) scale(1.3333)" fill="#0b0f12"/><circle cx="880.5" cy="248.5" r="1.6" fill="#0d9488"/>
+
+      <rect x="697" y="284" width="34" height="34" rx="2.5" fill="#ebeef0"/><use href="#qr2" transform="translate(700,287) scale(1.3333)" fill="#0b0f12"/><circle cx="728.5" cy="286.5" r="1.6" fill="#0d9488"/>
+      <rect x="735" y="284" width="34" height="34" rx="2.5" fill="#ebeef0"/><use href="#qr3" transform="translate(738,287) scale(1.3333)" fill="#0b0f12"/><circle cx="766.5" cy="286.5" r="1.6" fill="#0d9488"/>
+      <rect x="773" y="284" width="34" height="34" rx="2.5" fill="#ebeef0"/><use href="#qr0" transform="translate(776,287) scale(1.3333)" fill="#0b0f12"/><circle cx="804.5" cy="286.5" r="1.6" fill="#0d9488"/>
+      <rect x="811" y="284" width="34" height="34" rx="2.5" fill="#ebeef0"/><use href="#qr1" transform="translate(814,287) scale(1.3333)" fill="#0b0f12"/><circle cx="842.5" cy="286.5" r="1.6" fill="#0d9488"/>
+      <rect x="849" y="284" width="34" height="34" rx="2.5" fill="#ebeef0"/><use href="#qr2" transform="translate(852,287) scale(1.3333)" fill="#0b0f12"/><circle cx="880.5" cy="286.5" r="1.6" fill="#0d9488"/>
+
+      <rect x="697" y="322" width="34" height="34" rx="2.5" fill="#ebeef0"/><use href="#qr3" transform="translate(700,325) scale(1.3333)" fill="#0b0f12"/><circle cx="728.5" cy="324.5" r="1.6" fill="#0d9488"/>
+      <rect x="735" y="322" width="34" height="34" rx="2.5" fill="#ebeef0"/><use href="#qr0" transform="translate(738,325) scale(1.3333)" fill="#0b0f12"/><circle cx="766.5" cy="324.5" r="1.6" fill="#0d9488"/>
+      <rect x="773" y="322" width="34" height="34" rx="2.5" fill="#ebeef0"/><use href="#qr2" transform="translate(776,325) scale(1.3333)" fill="#0b0f12"/><circle cx="804.5" cy="324.5" r="1.6" fill="#0d9488"/>
+      <rect x="811" y="322" width="34" height="34" rx="2.5" fill="#ebeef0"/><use href="#qr1" transform="translate(814,325) scale(1.3333)" fill="#0b0f12"/><circle cx="842.5" cy="324.5" r="1.6" fill="#d97706"/>
+      <rect x="849" y="322" width="34" height="34" rx="2.5" fill="#ebeef0"/><use href="#qr3" transform="translate(852,325) scale(1.3333)" fill="#0b0f12"/><circle cx="880.5" cy="324.5" r="1.6" fill="#d97706"/>
+
+      <text x="790" y="388" text-anchor="middle" font-size="9" fill="#94a3b8">每屏 15 码 &#183; 最高支持 8&#215;8</text>
+      <rect x="702" y="410" width="176" height="6" rx="3" fill="#27343d"/>
+      <rect x="702" y="410" width="118" height="6" rx="3" fill="url(#tealAccent)"/>
+    </g>
+
+    <!-- Stylized Smartphone -->
+    <g filter="url(#screenShadow)">
+      <rect x="950" y="226" width="92" height="174" rx="16" fill="#0f172a" stroke="#475569" stroke-width="1.6"/>
+      <rect x="956" y="240" width="80" height="144" rx="8" fill="#182026"/>
+      <rect x="984" y="232" width="24" height="4" rx="2" fill="#334155"/>
+      <circle cx="970" cy="254" r="3.5" fill="#ef4444"/>
+      <text x="978" y="257" font-size="8.5" font-weight="700" fill="#fca5a5" class="mono">REC 60fps</text>
+
+      <rect x="963" y="283" width="66" height="44" rx="4" fill="#101417" stroke="#5eead4" stroke-width="1" stroke-dasharray="3 2"/>
+      <rect x="966.75" y="287.75" width="10.5" height="10.5" rx="1" fill="#dce3e7"/><use href="#qr0" transform="translate(967.75,288.75) scale(0.4048)" fill="#0f172a"/>
+      <rect x="978.75" y="287.75" width="10.5" height="10.5" rx="1" fill="#dce3e7"/><use href="#qr1" transform="translate(979.75,288.75) scale(0.4048)" fill="#0f172a"/>
+      <rect x="990.75" y="287.75" width="10.5" height="10.5" rx="1" fill="#dce3e7"/><use href="#qr2" transform="translate(991.75,288.75) scale(0.4048)" fill="#0f172a"/>
+      <rect x="1002.75" y="287.75" width="10.5" height="10.5" rx="1" fill="#dce3e7"/><use href="#qr3" transform="translate(1003.75,288.75) scale(0.4048)" fill="#0f172a"/>
+      <rect x="1014.75" y="287.75" width="10.5" height="10.5" rx="1" fill="#dce3e7"/><use href="#qr1" transform="translate(1015.75,288.75) scale(0.4048)" fill="#0f172a"/>
+      <rect x="966.75" y="299.75" width="10.5" height="10.5" rx="1" fill="#dce3e7"/><use href="#qr2" transform="translate(967.75,300.75) scale(0.4048)" fill="#0f172a"/>
+      <rect x="978.75" y="299.75" width="10.5" height="10.5" rx="1" fill="#dce3e7"/><use href="#qr3" transform="translate(979.75,300.75) scale(0.4048)" fill="#0f172a"/>
+      <rect x="990.75" y="299.75" width="10.5" height="10.5" rx="1" fill="#dce3e7"/><use href="#qr0" transform="translate(991.75,300.75) scale(0.4048)" fill="#0f172a"/>
+      <rect x="1002.75" y="299.75" width="10.5" height="10.5" rx="1" fill="#dce3e7"/><use href="#qr1" transform="translate(1003.75,300.75) scale(0.4048)" fill="#0f172a"/>
+      <rect x="1014.75" y="299.75" width="10.5" height="10.5" rx="1" fill="#dce3e7"/><use href="#qr2" transform="translate(1015.75,300.75) scale(0.4048)" fill="#0f172a"/>
+      <rect x="966.75" y="311.75" width="10.5" height="10.5" rx="1" fill="#dce3e7"/><use href="#qr3" transform="translate(967.75,312.75) scale(0.4048)" fill="#0f172a"/>
+      <rect x="978.75" y="311.75" width="10.5" height="10.5" rx="1" fill="#dce3e7"/><use href="#qr0" transform="translate(979.75,312.75) scale(0.4048)" fill="#0f172a"/>
+      <rect x="990.75" y="311.75" width="10.5" height="10.5" rx="1" fill="#dce3e7"/><use href="#qr2" transform="translate(991.75,312.75) scale(0.4048)" fill="#0f172a"/>
+      <rect x="1002.75" y="311.75" width="10.5" height="10.5" rx="1" fill="#dce3e7"/><use href="#qr1" transform="translate(1003.75,312.75) scale(0.4048)" fill="#0f172a"/>
+      <rect x="1014.75" y="311.75" width="10.5" height="10.5" rx="1" fill="#dce3e7"/><use href="#qr3" transform="translate(1015.75,312.75) scale(0.4048)" fill="#0f172a"/>
+
+      <circle cx="996" cy="364" r="9.5" fill="none" stroke="#e2e8f0" stroke-width="1.8"/>
+      <rect x="991.5" y="359.5" width="9" height="9" rx="2" fill="#ef4444"/>
+    </g>
+
+    <!-- Visual Grid Preset Selector Icons -->
+    <rect x="688" y="446" width="82" height="36" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1"/>
+    <rect x="703" y="456.5" width="6.5" height="6.5" rx="1.2" fill="#64748b"/>
+    <rect x="711.5" y="456.5" width="6.5" height="6.5" rx="1.2" fill="#64748b"/>
+    <rect x="703" y="465" width="6.5" height="6.5" rx="1.2" fill="#64748b"/>
+    <rect x="711.5" y="465" width="6.5" height="6.5" rx="1.2" fill="#64748b"/>
+    <text x="747" y="468.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#475569" class="mono">2&#215;2</text>
+
+    <rect x="779" y="446" width="82" height="36" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1"/>
+    <rect x="791" y="456.5" width="5.5" height="6.5" rx="1.2" fill="#64748b"/>
+    <rect x="798.5" y="456.5" width="5.5" height="6.5" rx="1.2" fill="#64748b"/>
+    <rect x="806" y="456.5" width="5.5" height="6.5" rx="1.2" fill="#64748b"/>
+    <rect x="791" y="465" width="5.5" height="6.5" rx="1.2" fill="#64748b"/>
+    <rect x="798.5" y="465" width="5.5" height="6.5" rx="1.2" fill="#64748b"/>
+    <rect x="806" y="465" width="5.5" height="6.5" rx="1.2" fill="#64748b"/>
+    <text x="838" y="468.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#475569" class="mono">3&#215;2</text>
+
+    <rect x="870" y="446" width="82" height="36" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.6"/>
+    <rect x="879.5" y="457" width="3.3" height="3.3" rx="0.7" fill="#0d9488"/><rect x="884.2" y="457" width="3.3" height="3.3" rx="0.7" fill="#0d9488"/><rect x="888.9" y="457" width="3.3" height="3.3" rx="0.7" fill="#0d9488"/><rect x="893.6" y="457" width="3.3" height="3.3" rx="0.7" fill="#0d9488"/><rect x="898.3" y="457" width="3.3" height="3.3" rx="0.7" fill="#0d9488"/>
+    <rect x="879.5" y="462.2" width="3.3" height="3.3" rx="0.7" fill="#0d9488"/><rect x="884.2" y="462.2" width="3.3" height="3.3" rx="0.7" fill="#0d9488"/><rect x="888.9" y="462.2" width="3.3" height="3.3" rx="0.7" fill="#0d9488"/><rect x="893.6" y="462.2" width="3.3" height="3.3" rx="0.7" fill="#0d9488"/><rect x="898.3" y="462.2" width="3.3" height="3.3" rx="0.7" fill="#0d9488"/>
+    <rect x="879.5" y="467.4" width="3.3" height="3.3" rx="0.7" fill="#0d9488"/><rect x="884.2" y="467.4" width="3.3" height="3.3" rx="0.7" fill="#0d9488"/><rect x="888.9" y="467.4" width="3.3" height="3.3" rx="0.7" fill="#0d9488"/><rect x="893.6" y="467.4" width="3.3" height="3.3" rx="0.7" fill="#0d9488"/><rect x="898.3" y="467.4" width="3.3" height="3.3" rx="0.7" fill="#0d9488"/>
+    <text x="930" y="468.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f766e" class="mono">5&#215;3</text>
+
+    <rect x="961" y="446" width="82" height="36" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1"/>
+    <rect x="970" y="456.2" width="2.6" height="2.6" rx="0.6" fill="#64748b"/><rect x="973.8" y="456.2" width="2.6" height="2.6" rx="0.6" fill="#64748b"/><rect x="977.6" y="456.2" width="2.6" height="2.6" rx="0.6" fill="#64748b"/><rect x="981.4" y="456.2" width="2.6" height="2.6" rx="0.6" fill="#64748b"/><rect x="985.2" y="456.2" width="2.6" height="2.6" rx="0.6" fill="#64748b"/><rect x="989" y="456.2" width="2.6" height="2.6" rx="0.6" fill="#64748b"/>
+    <rect x="970" y="460.4" width="2.6" height="2.6" rx="0.6" fill="#64748b"/><rect x="973.8" y="460.4" width="2.6" height="2.6" rx="0.6" fill="#64748b"/><rect x="977.6" y="460.4" width="2.6" height="2.6" rx="0.6" fill="#64748b"/><rect x="981.4" y="460.4" width="2.6" height="2.6" rx="0.6" fill="#64748b"/><rect x="985.2" y="460.4" width="2.6" height="2.6" rx="0.6" fill="#64748b"/><rect x="989" y="460.4" width="2.6" height="2.6" rx="0.6" fill="#64748b"/>
+    <rect x="970" y="464.6" width="2.6" height="2.6" rx="0.6" fill="#64748b"/><rect x="973.8" y="464.6" width="2.6" height="2.6" rx="0.6" fill="#64748b"/><rect x="977.6" y="464.6" width="2.6" height="2.6" rx="0.6" fill="#64748b"/><rect x="981.4" y="464.6" width="2.6" height="2.6" rx="0.6" fill="#64748b"/><rect x="985.2" y="464.6" width="2.6" height="2.6" rx="0.6" fill="#64748b"/><rect x="989" y="464.6" width="2.6" height="2.6" rx="0.6" fill="#64748b"/>
+    <rect x="970" y="468.8" width="2.6" height="2.6" rx="0.6" fill="#64748b"/><rect x="973.8" y="468.8" width="2.6" height="2.6" rx="0.6" fill="#64748b"/><rect x="977.6" y="468.8" width="2.6" height="2.6" rx="0.6" fill="#64748b"/><rect x="981.4" y="468.8" width="2.6" height="2.6" rx="0.6" fill="#64748b"/><rect x="985.2" y="468.8" width="2.6" height="2.6" rx="0.6" fill="#64748b"/><rect x="989" y="468.8" width="2.6" height="2.6" rx="0.6" fill="#64748b"/>
+    <text x="1021" y="468.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#475569" class="mono">6&#215;4</text>
+  </g>
+
+  <line x1="1064" y1="312" x2="1090" y2="312" stroke="#4f46e5" stroke-width="2.4" marker-end="url(#arrowIndigo)"/>
+
+  <!-- STAGE 4: Visual Image-Processing Decoder Pipeline -->
+  <g class="sans">
+    <rect x="1098" y="124" width="298" height="374" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" filter="url(#cardShadow)"/>
+    <rect x="1118" y="140" width="32" height="22" rx="11" fill="#e0e7ff"/>
+    <text x="1134" y="155" text-anchor="middle" font-size="11.5" font-weight="800" fill="#4338ca" class="mono">04</text>
+    <text x="1160" y="156" font-size="17" font-weight="800" fill="#0f172a">抗损解码还原</text>
+    <text x="1376" y="155" text-anchor="end" font-size="11" fill="#94a3b8" class="mono">decoder</text>
+
+    <!-- Mini Visual 1: Frame Dedup -->
+    <rect x="1118" y="178" width="258" height="72" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+    <!-- 3 mini video frames -->
+    <rect x="1130" y="192" width="28" height="38" rx="4" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.2"/>
+    <text x="1144" y="214" text-anchor="middle" font-size="10" font-weight="800" fill="#0f766e">&#10003;</text>
+    <rect x="1164" y="192" width="28" height="38" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-dasharray="3 2"/>
+    <text x="1178" y="214" text-anchor="middle" font-size="10" font-weight="700" fill="#94a3b8">&#8594;</text>
+    <rect x="1198" y="192" width="28" height="38" rx="4" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.2"/>
+    <text x="1212" y="214" text-anchor="middle" font-size="10" font-weight="800" fill="#0f766e">&#10003;</text>
+    <text x="1240" y="209" font-size="13" font-weight="800" fill="#1e293b">ROI 去重跳帧</text>
+    <text x="1240" y="229" font-size="11" fill="#64748b">跳过静止重复帧</text>
+
+    <line x1="1247" y1="252" x2="1247" y2="266" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrowSlate)"/>
+
+    <!-- Mini Visual 2: Glare/Moire -> Clean QR -->
+    <rect x="1118" y="272" width="258" height="92" rx="10" fill="#eef2ff" stroke="#c7d2fe"/>
+    <!-- Noisy / Glare mini QR -->
+    <rect x="1130" y="286" width="52" height="52" rx="5" fill="#94a3b8"/>
+    <use href="#qr0" transform="translate(1134,290) scale(1.76)" fill="#334155" opacity="0.62"/>
+    <rect x="1130" y="286" width="52" height="52" rx="5" fill="url(#moireLines)"/>
+    <circle cx="1148" cy="306" r="22" fill="url(#glareSpot)"/>
+    <text x="1156" y="352" text-anchor="middle" font-size="9.5" fill="#64748b">摩尔纹 / 反光</text>
+
+    <line x1="1187" y1="312" x2="1208" y2="312" stroke="#4f46e5" stroke-width="1.8" marker-end="url(#arrowIndigo)"/>
+
+    <!-- Clean restored mini QR -->
+    <rect x="1214" y="286" width="52" height="52" rx="5" fill="#ffffff" stroke="#4f46e5" stroke-width="1.4"/>
+    <use href="#qr0" transform="translate(1218,290) scale(1.76)" fill="#0f172a"/>
+    <text x="1240" y="352" text-anchor="middle" font-size="9.5" font-weight="700" fill="#4338ca">CLAHE + 识别</text>
+
+    <text x="1280" y="308" font-size="13" font-weight="800" fill="#312e81">多码并行</text>
+    <text x="1280" y="327" font-size="11" fill="#4338ca" class="mono">zxing-cpp</text>
+    <text x="1280" y="344" font-size="10.5" fill="#6366f1">多级抗损恢复</text>
+
+    <line x1="1247" y1="366" x2="1247" y2="380" stroke="#0d9488" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+
+    <!-- Mini Visual 3: Verified Restored Tables -->
+    <rect x="1118" y="386" width="258" height="92" rx="10" fill="#ecfdf5" stroke="#34d399" stroke-width="1.5"/>
+    <circle cx="1148" cy="422" r="16" fill="#10b981"/>
+    <path d="M1141,422 L1146,427.5 L1156,416" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1176" y="417" font-size="14" font-weight="800" fill="#065f46">100% 校验还原</text>
+    <text x="1176" y="436" font-size="11" font-weight="600" fill="#047857">GF(256) 消元 &#183; SHA-256 校验</text>
+
+    <!-- Restored colored file chips -->
+    <g transform="translate(1134, 448)" class="mono" font-size="9.5" font-weight="700">
+      <rect x="0" y="0" width="52" height="19" rx="4" fill="#ffffff" stroke="#6ee7b7"/>
+      <text x="26" y="13" text-anchor="middle" fill="#065f46">.csv &#10003;</text>
+      <rect x="58" y="0" width="52" height="19" rx="4" fill="#ffffff" stroke="#6ee7b7"/>
+      <text x="84" y="13" text-anchor="middle" fill="#065f46">.tsv &#10003;</text>
+      <rect x="116" y="0" width="54" height="19" rx="4" fill="#ffffff" stroke="#6ee7b7"/>
+      <text x="143" y="13" text-anchor="middle" fill="#065f46">.xlsx &#10003;</text>
+      <rect x="176" y="0" width="50" height="19" rx="4" fill="#ffffff" stroke="#6ee7b7"/>
+      <text x="201" y="13" text-anchor="middle" fill="#065f46">.pq &#10003;</text>
+    </g>
+  </g>
+
+  <!-- ==================== BOTTOM ROW: 2 REAL DATA PLOTS + CLI ==================== -->
+
+  <!-- PLOT A: Real Compression Benchmark Bar Chart -->
+  <g class="sans">
+    <rect x="44" y="520" width="462" height="266" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" filter="url(#cardShadow)"/>
+    <text x="64" y="548" font-size="15.5" font-weight="800" fill="#0f172a">实测无损压缩比</text>
+    <text x="488" y="548" text-anchor="end" font-size="11.5" font-weight="600" fill="#64748b">典型多表实测</text>
+    <line x1="64" y1="560" x2="488" y2="560" stroke="#e2e8f0" stroke-width="1.2"/>
+
+    <line x1="166.0" y1="572" x2="166.0" y2="736" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="166.0" y="752" text-anchor="middle" font-size="10" fill="#94a3b8" class="mono">0&#215;</text>
+    <line x1="211.5" y1="572" x2="211.5" y2="736" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="211.5" y="752" text-anchor="middle" font-size="10" fill="#94a3b8" class="mono">5&#215;</text>
+    <line x1="256.9" y1="572" x2="256.9" y2="736" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="256.9" y="752" text-anchor="middle" font-size="10" fill="#94a3b8" class="mono">10&#215;</text>
+    <line x1="302.4" y1="572" x2="302.4" y2="736" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="302.4" y="752" text-anchor="middle" font-size="10" fill="#94a3b8" class="mono">15&#215;</text>
+    <line x1="347.8" y1="572" x2="347.8" y2="736" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="347.8" y="752" text-anchor="middle" font-size="10" fill="#94a3b8" class="mono">20&#215;</text>
+    <line x1="166" y1="572" x2="166" y2="736" stroke="#cbd5e1" stroke-width="1.3"/>
+    <text x="156" y="596" text-anchor="end" font-size="11" font-weight="600" fill="#334155" class="mono">records.csv</text>
+    <rect x="166" y="584" width="190.0" height="17" rx="4.5" fill="#0d9488" opacity="0.9"/>
+    <text x="363.0" y="596" font-size="11.5" font-weight="800" fill="#0d9488" class="mono">20.9&#215;</text>
+    <text x="488" y="596" text-anchor="end" font-size="10" fill="#94a3b8" class="mono">16.1K→0.8K</text>
+    <text x="156" y="627" text-anchor="end" font-size="11" font-weight="600" fill="#334155" class="mono">catalog.tsv</text>
+    <rect x="166" y="615" width="159.1" height="17" rx="4.5" fill="#14b8a6" opacity="0.9"/>
+    <text x="332.1" y="627" font-size="11.5" font-weight="800" fill="#14b8a6" class="mono">17.5&#215;</text>
+    <text x="488" y="627" text-anchor="end" font-size="10" fill="#94a3b8" class="mono">12.7K→0.7K</text>
+    <text x="156" y="658" text-anchor="end" font-size="11" font-weight="600" fill="#334155" class="mono">plain.xlsx</text>
+    <rect x="166" y="646" width="158.2" height="17" rx="4.5" fill="#0284c7" opacity="0.9"/>
+    <text x="331.2" y="658" font-size="11.5" font-weight="800" fill="#0284c7" class="mono">17.4&#215;</text>
+    <text x="488" y="658" text-anchor="end" font-size="10" fill="#94a3b8" class="mono">12.0K→0.7K</text>
+    <text x="156" y="689" text-anchor="end" font-size="11" font-weight="600" fill="#334155" class="mono">dataset.pq</text>
+    <rect x="166" y="677" width="15.5" height="17" rx="4.5" fill="#6366f1" opacity="0.9"/>
+    <text x="188.5" y="689" font-size="11.5" font-weight="800" fill="#6366f1" class="mono">1.7&#215;</text>
+    <text x="488" y="689" text-anchor="end" font-size="10" fill="#94a3b8" class="mono">8.7K→5.1K</text>
+    <text x="156" y="720" text-anchor="end" font-size="11" font-weight="600" fill="#334155" class="mono">formatted.xlsx</text>
+    <rect x="166" y="708" width="14.0" height="17" rx="4.5" fill="#d97706" opacity="0.9"/>
+    <text x="187.0" y="720" font-size="11.5" font-weight="800" fill="#d97706" class="mono">1.5&#215;</text>
+    <text x="488" y="720" text-anchor="end" font-size="10" fill="#94a3b8" class="mono">5.2K→3.5K</text>
+
+    <text x="64" y="773" font-size="10.2" fill="#94a3b8">注：parquet 与样式 xlsx 原文件已内置压缩，剥离重压后仍进一步瘦身</text>
+  </g>
+
+  <!-- PLOT B: 2D Capture Profile Tradeoff Plot -->
+  <g class="sans">
+    <rect x="524" y="520" width="462" height="266" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" filter="url(#cardShadow)"/>
+    <text x="544" y="548" font-size="15.5" font-weight="800" fill="#0f172a">拍屏预设：抗损 vs 速率</text>
+    <text x="966" y="548" text-anchor="end" font-size="11.5" font-weight="600" fill="#64748b">默认 5&#215;3 阵列</text>
+    <line x1="544" y1="560" x2="966" y2="560" stroke="#e2e8f0" stroke-width="1.2"/>
+
+    <!-- Axis Titles -->
+    <text x="544" y="654" transform="rotate(-90 544 654)" text-anchor="middle" font-size="10.5" font-weight="700" fill="#64748b">FEC 冗余倍数</text>
+    <text x="770" y="771" text-anchor="middle" font-size="10.5" font-weight="700" fill="#64748b">码流速率 (KB/s &#183; 每屏 15 码)</text>
+
+    <line x1="590.0" y1="574" x2="590.0" y2="730" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="590.0" y="746" text-anchor="middle" font-size="10" fill="#94a3b8" class="mono">0</text>
+    <line x1="705.2" y1="574" x2="705.2" y2="730" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="705.2" y="746" text-anchor="middle" font-size="10" fill="#94a3b8" class="mono">40</text>
+    <line x1="820.4" y1="574" x2="820.4" y2="730" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="820.4" y="746" text-anchor="middle" font-size="10" fill="#94a3b8" class="mono">80</text>
+    <line x1="935.6" y1="574" x2="935.6" y2="730" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="935.6" y="746" text-anchor="middle" font-size="10" fill="#94a3b8" class="mono">120</text>
+    <line x1="590" y1="704.0" x2="950" y2="704.0" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="582" y="707.5" text-anchor="end" font-size="10" fill="#94a3b8" class="mono">1.6&#215;</text>
+    <line x1="590" y1="669.3" x2="950" y2="669.3" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="582" y="672.8" text-anchor="end" font-size="10" fill="#94a3b8" class="mono">1.8&#215;</text>
+    <line x1="590" y1="634.7" x2="950" y2="634.7" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="582" y="638.2" text-anchor="end" font-size="10" fill="#94a3b8" class="mono">2.0&#215;</text>
+    <line x1="590" y1="600.0" x2="950" y2="600.0" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="582" y="603.5" text-anchor="end" font-size="10" fill="#94a3b8" class="mono">2.2&#215;</text>
+    <line x1="590" y1="730" x2="950" y2="730" stroke="#cbd5e1" stroke-width="1.3"/>
+    <line x1="590" y1="574" x2="590" y2="730" stroke="#cbd5e1" stroke-width="1.3"/>
+    <path d="M636.4,600.0 C660.0,620.0 668.0,620.0 686.2,634.7 S735.0,658.0 765.5,669.3 S870.0,695.0 919.1,704.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4"/>
+    <circle cx="636.4" cy="600.0" r="6" fill="#d97706" stroke="#ffffff" stroke-width="2"/>
+    <text x="650.4" y="590.0" font-size="11.5" font-weight="800" fill="#d97706" class="mono">ultra</text>
+    <text x="696.4" y="590.0" font-size="10.5" font-weight="600" fill="#475569">弱光/抖动</text>
+    <text x="650.4" y="603.0" font-size="9.5" fill="#64748b" class="mono">ECC-Q &#183; 16.1 KB/s</text>
+    <circle cx="686.2" cy="634.7" r="14" fill="#14b8a6" opacity="0.18"/>
+    <circle cx="686.2" cy="634.7" r="7.5" fill="#0d9488" stroke="#ffffff" stroke-width="2.2"/>
+    <rect x="704.2" y="612.7" width="136" height="34" rx="7" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.2"/>
+    <text x="712.2" y="627.2" font-size="11.5" font-weight="800" fill="#0f766e" class="mono">robust *</text>
+    <text x="780.2" y="627.2" font-size="10.5" font-weight="700" fill="#0f766e">默认手持</text>
+    <text x="712.2" y="640.7" font-size="9.5" fill="#0f766e" class="mono">ECC-M &#183; 33.4 KB/s</text>
+    <circle cx="765.5" cy="669.3" r="6" fill="#0284c7" stroke="#ffffff" stroke-width="2"/>
+    <text x="646.5" y="693.3" font-size="11.5" font-weight="800" fill="#0284c7" class="mono">balanced</text>
+    <text x="712.5" y="693.3" font-size="10.5" font-weight="600" fill="#475569">桌面近距</text>
+    <text x="646.5" y="706.3" font-size="9.5" fill="#64748b" class="mono">ECC-L &#183; 60.9 KB/s</text>
+    <circle cx="919.1" cy="704.0" r="6" fill="#4f46e5" stroke="#ffffff" stroke-width="2"/>
+    <text x="832.0" y="664.0" font-size="11.5" font-weight="800" fill="#4f46e5" class="mono">fast</text>
+    <text x="868.0" y="664.0" font-size="10.5" font-weight="600" fill="#475569">支架/录屏</text>
+    <text x="832.0" y="677.0" font-size="9.5" fill="#64748b" class="mono">ECC-L &#183; 114.3 KB/s</text>
+  </g>
+
+  <!-- CARD C: Ultra-Compact 3-Step CLI -->
+  <g class="sans">
+    <rect x="1004" y="520" width="392" height="266" rx="16" fill="#0f172a" filter="url(#cardShadow)"/>
+    <circle cx="1026" cy="542" r="5" fill="#ef4444"/>
+    <circle cx="1044" cy="542" r="5" fill="#f59e0b"/>
+    <circle cx="1062" cy="542" r="5" fill="#10b981"/>
+    <text x="1082" y="546" font-size="12.5" font-weight="700" fill="#94a3b8">三步上手</text>
+    <text x="1376" y="546" text-anchor="end" font-size="11" fill="#64748b" class="mono">Python 3.12+</text>
+    <line x1="1004" y1="560" x2="1396" y2="560" stroke="#1e293b" stroke-width="1.2"/>
+
+    <g class="mono" font-size="12.5">
+      <text x="1024" y="588" fill="#64748b" class="sans"># 1. 预估体积与时长</text>
+      <text x="1024" y="608" fill="#5eead4">$</text>
+      <text x="1039" y="608" fill="#f8fafc">qrtable inspect tables/</text>
+
+      <text x="1024" y="642" fill="#64748b" class="sans"># 2. 生成离线多码 HTML</text>
+      <text x="1024" y="662" fill="#5eead4">$</text>
+      <text x="1039" y="662" fill="#f8fafc">qrtable encode tables/ -o p.html</text>
+
+      <text x="1024" y="696" fill="#64748b" class="sans"># 3. 拍屏录像解码还原</text>
+      <text x="1024" y="716" fill="#5eead4">$</text>
+      <text x="1039" y="716" fill="#f8fafc">qrtable decode clip.mp4 -o out/</text>
+    </g>
+
+    <!-- Bottom 3 Feature Pills -->
+    <g transform="translate(1024, 740)" font-size="11" font-weight="700">
+      <rect x="0" y="0" width="106" height="26" rx="13" fill="#182730" stroke="#28434f"/>
+      <text x="53" y="17" text-anchor="middle" fill="#7ee3d4">零外部依赖</text>
+
+      <rect x="118" y="0" width="110" height="26" rx="13" fill="#182730" stroke="#28434f"/>
+      <text x="173" y="17" text-anchor="middle" fill="#7ee3d4">中途任意起停</text>
+
+      <rect x="240" y="0" width="110" height="26" rx="13" fill="#182730" stroke="#28434f"/>
+      <text x="295" y="17" text-anchor="middle" fill="#7ee3d4">多段录像合并</text>
+    </g>
+  </g>
+</svg>

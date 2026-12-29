@@ -1,0 +1,38 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+# Build & packaging artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+
+# Tool caches
+.mypy_cache/
+.ruff_cache/
+
+# OS & editor files
+.DS_Store
+._*
+.idea/
+.vscode/
+
+# Local outputs
+qrtable_player.html
+restored_tables/
+tables/
+
+# Recorded videos
+*.mov
+*.MOV
+*.mp4
+*.MP4
+*.mkv
+*.m4v
